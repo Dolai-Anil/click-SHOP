@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ecommerce Website</title>
+
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" integrity="sha384-JcKb8q3iqJ61gNV9KGb8thSsNjpSL0n8PARn9HuZOnIxN0hoP+VmmDGMN5t9UJ0Z" crossorigin="anonymous" />
+    <script src="https://kit.fontawesome.com/ac42c3b1f7.js" crossorigin="anonymous"></script>
+
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <!-- ========== 1. NAVBAR & BANNER ========== -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-light sticky-top">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#home"><img src="https://placehold.co/160x100/ffd300/19232d/png?text=clickSHOP" alt="Logo" /></a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+                <div class="navbar-nav ml-auto">
+                    <a class="nav-link active" href="#home" id="navItem1">Home <span class="sr-only">(current)</span></a>
+                    <a class="nav-link" href="#products" id="navItem2">Products</a>
+                    <a class="nav-link" href="#services" id="navItem3">Services</a>
+                    <a class="nav-link" href="#explore" id="navItem4">Explore Deals & Offers</a>
+                    <a class="nav-link" href="#blogs" id="navItem5">Trending Blogs</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div id="home">
+        <div id="carouselExampleIndicators" class="carousel slide" data-ride="carousel">
+            <ol class="carousel-indicators">
+                <li data-target="#carouselExampleIndicators" data-slide-to="0" class="active"></li>
+                <li data-target="#carouselExampleIndicators" data-slide-to="1"></li>
+                <li data-target="#carouselExampleIndicators" data-slide-to="2"></li>
+            </ol>
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="https://placehold.co/1200x450/ad2167/ffffff/png?text=Big+Festive+Sale" class="img d-block w-100" alt="Banner 1" />
+                </div>
+                <div class="carousel-item">
+                    <img src="https://placehold.co/1200x450/183b56/ffffff/png?text=New+Arrivals" class="img d-block w-100" alt="Banner 2" />
+                </div>
+                <div class="carousel-item">
+                    <img src="https://placehold.co/1200x450/f49541/ffffff/png?text=Up+to+70%25+Off" class="img d-block w-100" alt="Banner 3" />
+                </div>
+            </div>
+            <a class="carousel-control-prev" href="#carouselExampleIndicators" role="button" data-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="sr-only">Previous</span>
+            </a>
+            <a class="carousel-control-next" href="#carouselExampleIndicators" role="button" data-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="sr-only">Next</span>
+            </a>
+        </div>
+    </div>
+
+    <!-- ========== 2. SERVICES ========== -->
+    <div id="services" class="pt-5 pb-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <h1>Our Services</h1>
+                    <p>Most online stores offer lower prices. Online shopping makes price comparison simpler and quicker. It is very convenient to shop from where you are located.</p>
+                </div>
+                <div class="col-12 col-md-4">
+                    <div class="ff-delivery-card m-3 shadow">
+                        <img src="https://placehold.co/160x180/f5f7fa/183b56/png?text=Delivery" class="ff-image" alt="Delivery" />
+                        <h1>Fast and free Delivery</h1>
+                        <p>Fast, Free and convenient delivery choices on millions of items</p>
+                    </div>
+                </div>
+                <div class="col-12 col-md-4">
+                    <div class="money-card m-3 shadow">
+                        <img src="https://placehold.co/160x180/f5f7fa/183b56/png?text=Money+Back" class="money-image" alt="Money back" />
+                        <h1>100% money back guarantee</h1>
+                        <p>This is probably the most popular guarantee in the world.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-md-4">
+                    <div class="online-card m-3 shadow">
+                        <img src="https://placehold.co/160x180/f5f7fa/183b56/png?text=24x7" class="online-image" alt="Support" />
+                        <h1>Online support</h1>
+                        <p>Our online support will provide you with many useful functions, valuable info, tips.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ========== 3. PRODUCTS ========== -->
+    <div id="products" class="pt-5 pb-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <h1 class="heading-2 mb-3">Our products</h1>
+                </div>
+
+                <div class="col-12 col-md-6">
+                    <div class="section-bg-container d-flex flex-column justify-content-end p-4 mb-3">
+                        <h1 class="heading mb-3">Smart Headphones</h1>
+                        <p class="caption mb-4">Headphones with deep bass</p>
+                        <button type="button" class="custom-button" data-toggle="modal" data-target="#smartheadphonemodal">View Details</button>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-6">
+                    <div class="section-bg-container-2 d-flex flex-column justify-content-end p-4 mb-3">
+                        <h1 class="heading mb-3">Laptops</h1>
+                        <p class="caption mb-4">Explore vast collection of laptops</p>
+                        <button type="button" class="custom-button" data-toggle="modal" data-target="#laptopmodal">View Details</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Headphones modal -->
+        <div class="modal fade" id="smartheadphonemodal" tabindex="-1" aria-labelledby="headphoneModalLabel" aria-hidden="true">
+            <div class="modal-dialog mt-5">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title" id="headphoneModalLabel">Sony WH-1000XM4 Noise Cancelling Headphones</h5>
+                        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                            <span aria-hidden="true">&times;</span>
+                        </button>
+                    </div>
+                    <div class="modal-body">
+                        WH-1000XM4 Headphones blend sophisticated styling with exceptional comfort. Super-soft, pressure-relieving earpads in foamed urethane evenly distribute pressure and increase ear/pad contact for a stable fit. And with a lighter-weight design, you'll barely notice you're wearing them.
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-transparent button">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Laptop modal -->
+        <div class="modal fade" id="laptopmodal" tabindex="-1" aria-labelledby="laptopModalLabel" aria-hidden="true">
+            <div class="modal-dialog mt-5">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title" id="laptopModalLabel">Inspiron 14 5490 Core i5 Laptop</h5>
+                        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                            <span aria-hidden="true">&times;</span>
+                        </button>
+                    </div>
+                    <div class="modal-body">
+                        Inspiron is a Windows 10 laptop with a 15.60-inch display that has a resolution of 1920x1080 pixels. It is powered by an APU Quad Core A6 processor and it comes with 8GB of RAM.
+                        The Dell Inspiron packs 1TB of HDD storage.
+                        Graphics are powered by Nvidia GeForce GTX 1050.
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-dismiss="modal">Close</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ========== 4. OFFERS ========== -->
+    <div id="offers" class="pt-5 pb-5">
+        <div class="container">
+            <div class="row linear-gradient-background-with-more-colors align-items-center pt-4 pb-4">
+                <div class="col-12 col-md-6 order-md-2 mb-3">
+                    <div class="d-flex flex-row justify-content-center">
+                        <img src="https://placehold.co/600x300/ffffff/ad2167/png?text=Special+Offer" alt="Special offer" />
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 order-md-3 mb-3">
+                    <div class="d-flex flex-row justify-content-center">
+                        <img src="https://placehold.co/600x400/ffffff/dd5d97/png?text=Appliances" class="w-100" alt="Appliances" />
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 order-md-1 text-center mb-3">
+                    <h1 class="head">BEST NEW YEAR OFFER</h1>
+                    <p class="para">Best time to buy. Save up to <span>70%</span></p>
+                    <div class="d-flex flex-row justify-content-center">
+                        <img src="https://placehold.co/400x250/19232d/ffd300/png?text=Credit+Card" class="w-50" alt="Credit card offer" />
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ========== 5. TRENDING BLOGS ========== -->
+    <div id="blogs" class="section pt-5 pb-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <h1 class="section-heading">Trending Blogs</h1>
+                </div>
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="shadow card p-3 mb-3">
+                        <img src="https://placehold.co/600x400/e4e7eb/323f4b/png?text=Fountain+Pens" class="img w-100" alt="Fountain pens" />
+                        <p class="card-title">Fountain Pens</p>
+                        <h1 class="card-head">Guide to Fountain Pen Nibs</h1>
+                        <p class="card-title">If you're having trouble with a Fountain Pen whether it's scratchy</p>
+                        <a href="#" class="link">
+                            READ MORE
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" class="bi bi-arrow-right-short">
+                                <path fill-rule="evenodd" d="M4 8a.5.5 0 0 1 .5-.5h5.793L8.146 5.354a.5.5 0 1 1 .708-.708l3 3a.5.5 0 0 1 0 .708l-3 3a.5.5 0 0 1-.708-.708L10.293 8.5H4.5A.5.5 0 0 1 4 8z" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="shadow card p-3 mb-3">
+                        <img src="https://placehold.co/600x400/e4e7eb/323f4b/png?text=Todo+List" class="img w-100" alt="Todo list" />
+                        <p class="card-title">Productivity</p>
+                        <h1 class="card-head">How to craft a Better Todo List</h1>
+                        <p class="card-title">A well-crafted Todo list acts as guiding light for day...</p>
+                        <a href="#" class="link">
+                            READ MORE
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" class="bi bi-arrow-right-short">
+                                <path fill-rule="evenodd" d="M4 8a.5.5 0 0 1 .5-.5h5.793L8.146 5.354a.5.5 0 1 1 .708-.708l3 3a.5.5 0 0 1 0 .708l-3 3a.5.5 0 0 1-.708-.708L10.293 8.5H4.5A.5.5 0 0 1 4 8z" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ========== 6. EXPLORE DEALS & OFFERS ========== -->
+    <div id="explore" class="explore-section pt-5 pb-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <h1 class="section-heading mb-3">Explore Deals & Offers</h1>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="shadow item-card p-3 mb-3">
+                        <h1 class="card-head">Up to 80% off | Electronics & Gadgets</h1>
+                        <div class="d-flex flex-row">
+                            <div class="text-center">
+                                <div class="card-img-container">
+                                    <img src="https://placehold.co/200x200/f5f7fa/323f4b/png?text=Watch" class="image" alt="Smart watch" />
+                                </div>
+                                <p class="card-title">Smart Watch</p>
+                            </div>
+                            <div class="text-center">
+                                <div class="card-img-container">
+                                    <img src="https://placehold.co/200x200/f5f7fa/323f4b/png?text=Camera" class="image" alt="Cameras" />
+                                </div>
+                                <p class="card-title">Cameras</p>
+                            </div>
+                        </div>
+                        <div class="d-flex flex-row">
+                            <div class="text-center">
+                                <div class="card-img-container">
+                                    <img src="https://placehold.co/200x200/f5f7fa/323f4b/png?text=Fitness" class="image" alt="Sports and fitness" />
+                                </div>
+                                <p class="card-title">Sports & Fitness</p>
+                            </div>
+                            <div class="text-center">
+                                <div class="card-img-container">
+                                    <img src="https://placehold.co/200x200/f5f7fa/323f4b/png?text=Earphones" class="image" alt="Earphones" />
+                                </div>
+                                <p class="card-title">Earphones</p>
+                            </div>
+                        </div>
+                        <a href="#" class="item-link">SEE ALL DEALS</a>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="shadow item-card p-3 mb-3">
+                        <h1 class="card-head">Festive offers TV's & appliances</h1>
+                        <div class="card-img-container">
+                            <img src="https://placehold.co/400x250/f5f7fa/323f4b/png?text=TV" class="image w-100" alt="TV" />
+                        </div>
+                        <a href="#" class="item-link">SEE ALL DEALS</a>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="shadow item-card p-3 mb-3">
+                        <h1 class="card-head">Under Rs 4000 | Friendly Accessories</h1>
+                        <div class="d-flex flex-row">
+                            <div class="text-center">
+                                <div class="card-img-container">
+                                    <img src="https://placehold.co/200x200/f5f7fa/323f4b/png?text=Tablet" class="image" alt="Tablet" />
+                                </div>
+                                <p class="card-title">Tablet</p>
+                            </div>
+                            <div class="text-center">
+                                <div class="card-img-container">
+                                    <img src="https://placehold.co/200x200/f5f7fa/323f4b/png?text=PlayStation" class="image" alt="PlayStation" />
+                                </div>
+                                <p class="card-title">PlayStation</p>
+                            </div>
+                        </div>
+                        <div class="d-flex flex-row">
+                            <div class="text-center">
+                                <div class="card-img-container">
+                                    <img src="https://placehold.co/200x200/f5f7fa/323f4b/png?text=Speakers" class="image" alt="Speakers" />
+                                </div>
+                                <p class="card-title">Speakers</p>
+                            </div>
+                            <div class="text-center">
+                                <div class="card-img-container">
+                                    <img src="https://placehold.co/200x200/f5f7fa/323f4b/png?text=VR+Set" class="image" alt="VR set" />
+                                </div>
+                                <p class="card-title">V R Set</p>
+                            </div>
+                        </div>
+                        <a href="#" class="item-link">SEE ALL DEALS</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ========== 7. CONTACT US ========== -->
+    <div id="contact" class="bg-container text-center pt-5 pb-5">
+        <h1 class="head">Let us Join Together</h1>
+        <button class="btn btn-transparent button">CONTACT US</button>
+    </div>
+
+    <!-- ========== 8. FOOTER ========== -->
+    <div id="footer" class="e-container pt-5 pb-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="text-center text-md-left">
+                        <img src="https://placehold.co/160x100/ffd300/19232d/png?text=clickSHOP" class="img" alt="Logo" />
+                        <div class="d-flex flex-row justify-content-center justify-content-md-start mt-3 mb-3">
+                            <i class="fa-brands fa-google icon"></i>
+                            <i class="fa-brands fa-twitter icon"></i>
+                            <i class="fa-brands fa-instagram icon"></i>
+                            <i class="fa-brands fa-linkedin icon"></i>
+                        </div>
+                        <p class="discp">37, Ayur Vigyan Nagar, New Delhi, India</p>
+                    </div>
+                </div>
+
+                <div class="col-6 col-lg-3 mt-3">
+                    <h1 class="head">Get to know us</h1>
+                    <ul class="list">
+                        <li class="discp">About us</li>
+                        <li class="discp">Career</li>
+                        <li class="discp">Press Releases</li>
+                        <li class="discp">Gift a smile</li>
+                    </ul>
+                </div>
+
+                <div class="col-6 col-lg-3 mt-3">
+                    <h1 class="head">Connect with us</h1>
+                    <ul class="list">
+                        <li class="discp">Facebook</li>
+                        <li class="discp">Twitter</li>
+                        <li class="discp">Instagram</li>
+                    </ul>
+                </div>
+
+                <div class="col-6 col-lg-3 mt-3">
+                    <h1 class="head">Let us help</h1>
+                    <ul class="list">
+                        <li class="discp">100% purchase protection</li>
+                        <li class="discp">Your Account</li>
+                        <li class="discp">Return center</li>
+                        <li class="discp">Help</li>
+                    </ul>
+                </div>
+
+                <div class="col-12">
+                    <hr class="hr-line" />
+                </div>
+                <div class="col-12 text-center">
+                    <i class="fa-regular fa-copyright icon mr-1" aria-hidden="true"></i>
+                    <span class="copy">2020 by Rahul. Created with Bootstrap</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap JS (loaded at the end so the page renders faster) -->
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js" integrity="sha384-9/reFTGAW83EW2RDu2S0VKaIzap3H66lZH81PoYlFhbGU+6BZp6G7niu735Sk7lN" crossorigin="anonymous"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js" integrity="sha384-B4gt1jrGC7Jh4AgTPSdUtOBvfO8shuf57BaghqFfPlYxofvL8/KUEfYiJOMMV+rV" crossorigin="anonymous"></script>
+</body>
+
+</html>
